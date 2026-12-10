@@ -3,7 +3,7 @@
  "package": "asgiproxy",
  "version": "1.0.0",
  "title": "مكتبة asgiproxy للغة APL",
- "description": "مكتبة asgiproxy للغة APL. كلمات عربية للغة APL تلف حزمة asgiproxy.",
+ "description": "بناء وكلاء HTTP وWebSocket لتطبيقات ASGI بأسماء عربية: تعديل ترويسات العميل وتحديد عنوان الوجهة.",
  "entry": "asgiproxy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
